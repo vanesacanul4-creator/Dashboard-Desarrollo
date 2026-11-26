@@ -1,0 +1,46 @@
+vero@debian-pc:~/Documents/DASHBOARD DESARROLLO$ git init
+hint: Usando 'master' como el nombre de la rama inicial. Este nombre de rama predeterminado
+hint: está sujeto a cambios. Para configurar el nombre de la rama inicial para usar en todos
+hint: de sus nuevos repositorios, reprimiendo esta advertencia, llama a:
+hint:
+hint:   git config --global init.defaultBranch <nombre>
+hint:
+hint: Los nombres comúnmente elegidos en lugar de 'master' son 'main', 'trunk' y
+hint: 'development'. Se puede cambiar el nombre de la rama recién creada mediante este comando:
+hint:
+hint:   git branch -m <nombre>
+Inicializado repositorio Git vacío en /home/vero/Documents/DASHBOARD DESARROLLO/.git/
+vero@debian-pc:~/Documents/DASHBOARD DESARROLLO$ git add .
+vero@debian-pc:~/Documents/DASHBOARD DESARROLLO$ git commit -m "Primera version del simulador"
+[master (commit-raíz) e9f100f] Primera version del simulador
+ 7 files changed, 271 insertions(+)
+ create mode 100644 "CAPTURAS PARA DOCUMENTACI\303\223N/CAMBIO DE L\303\215NEA DE C\303\223DIGO PARA PUBLICAR EN L\303\215NEA.png"
+ create mode 100644 "CAPTURAS PARA DOCUMENTACI\303\223N/C\303\223DIGO EN PYTHON.png"
+ create mode 100644 "CAPTURAS PARA DOCUMENTACI\303\223N/INSTALACI\303\223N DE ENTORNO Y LIBRER\303\215AS.png"
+ create mode 100644 "CAPTURAS PARA DOCUMENTACI\303\223N/REPOSITORIO EN GIT"
+ create mode 100644 "CAPTURAS PARA DOCUMENTACI\303\223N/RESULTADO DEL CAMBIO DE L\303\215NEA DE C\303\223DIGO PARA P\303\232BLICAR EN L\303\215NEA.png"
+ create mode 100644 datos_presupuesto.xlsx
+ create mode 100644 simulador.py
+vero@debian-pc:~/Documents/DASHBOARD DESARROLLO$ git branch -M main
+vero@debian-pc:~/Documents/DASHBOARD DESARROLLO$ git remote add origin https://github.com/vanesacanul4-creator/Dashboard-Desarrollo.git
+vero@debian-pc:~/Documents/DASHBOARD DESARROLLO$ git remote -v
+origin  https://github.com/vanesacanul4-creator/Dashboard-Desarrollo.git (fetch)
+origin  https://github.com/vanesacanul4-creator/Dashboard-Desarrollo.git (push)
+vero@debian-pc:~/Documents/DASHBOARD DESARROLLO$ git push -u origin main
+Username for 'https://github.com': vanesacanul4-creator
+Password for 'https://vanesacanul4-creator@github.com': 
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Autenticación falló para 'https://github.com/vanesacanul4-creator/Dashboard-Desarrollo.git/'
+vero@debian-pc:~/Documents/DASHBOARD DESARROLLO$ git push -u origin main
+Username for 'https://github.com': vanesacanul4-creator
+Password for 'https://vanesacanul4-creator@github.com': 
+Enumerando objetos: 10, listo.
+Contando objetos: 100% (10/10), listo.
+Compresión delta usando hasta 16 hilos
+Comprimiendo objetos: 100% (10/10), listo.
+Escribiendo objetos: 100% (10/10), 750.72 KiB | 31.28 MiB/s, listo.
+Total 10 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/vanesacanul4-creator/Dashboard-Desarrollo.git
+ * [new branch]      main -> main
+rama 'main' configurada para rastrear 'origin/main'.
+vero@debian-pc:~/Documents/DASHBOARD DESARROLLO$ 
